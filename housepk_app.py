@@ -40,7 +40,7 @@ app.config['TEMPLATES_AUTO_RELOAD'] = True
 
 @app.route("/", methods=["GET"])
 def index():
-    return "this is feature 1"
+    return "this is merged feature (1 and 2)"
 
 @app.route("/predict", methods=["POST"])
 def predict():
